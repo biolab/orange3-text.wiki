@@ -20,6 +20,6 @@ Currently, we do not use ufal.udpipe package since it does not include wheels in
    python setup.py sdist
    python setup.py bdist_wheel
    ```
-The second build must be made with two versions of python
+   The second build must be made with two versions of python
 6. Test tar and wheels
 7. Upload to PyPI.
