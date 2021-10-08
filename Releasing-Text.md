@@ -3,11 +3,10 @@
 1. Update stable and master from upstream:
    
    ```
-   git checkout master
-   git pull upstream master
    git checkout stable
    git pull upstream stable
    git checkout master
+   git pull upstream master
    ```
 
 1. Set `IS_RELEASED = True` in `setup.py`.
