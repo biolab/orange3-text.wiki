@@ -7,6 +7,7 @@
    git pull upstream master
    git checkout stable
    git pull upstream stable
+   git checkout master
    ```
 
 1. Set `IS_RELEASED = True` in `setup.py`.
